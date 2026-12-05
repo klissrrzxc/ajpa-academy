@@ -1,0 +1,136 @@
+{
+  "id": "LAW-400",
+  "title": "Судебная деятельность",
+  "description": "Научитесь вести независимое судебное рассмотрение, оценивать доказательства и разрешать правовые споры.",
+  "version": "0.1",
+  "reviewedAt": "2026-12-05",
+  "status": "draft",
+  "durationMinutes": 45,
+  "requiredForExam": false,
+  "modules": [
+    {
+      "id": "LAW-400-01",
+      "title": "Профессия судьи: независимость и ответственность",
+      "durationMinutes": 6,
+      "file": "01.md",
+      "sources": [
+        {
+          "act": "judicial",
+          "sections": "§§ 1.2–1.4, 2.2–2.4, 3.1–3.3, 4.4, 14.1–14.5",
+          "url": "https://forum.santamaria-rp.com/threads/judicial-code-%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8595/"
+        },
+        {
+          "act": "constitution",
+          "sections": "глава 5",
+          "url": "https://forum.santamaria-rp.com/threads/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D1%8F-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8451/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-400-02",
+      "title": "Компетенция суда: какой вопрос и в каком порядке решать",
+      "durationMinutes": 7,
+      "file": "02.md",
+      "sources": [
+        {
+          "act": "judicial",
+          "sections": "§§ 2.1–2.4, 4.1–4.4, 5.1–5.2, 8.1, 9.1–9.5, 10.5",
+          "url": "https://forum.santamaria-rp.com/threads/judicial-code-%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8595/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§ 11.7",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        },
+        {
+          "act": "constitution",
+          "sections": "§§ 3.13–3.16, глава 5",
+          "url": "https://forum.santamaria-rp.com/threads/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D1%8F-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8451/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-400-03",
+      "title": "Судебное разбирательство и проверка уголовного принуждения",
+      "durationMinutes": 8,
+      "file": "03.md",
+      "sources": [
+        {
+          "act": "judicial",
+          "sections": "§§ 5.3–5.8, 10.2–10.5",
+          "url": "https://forum.santamaria-rp.com/threads/judicial-code-%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8595/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§§ 3.4, 8.1–8.5, 10.2–10.6, 10.9, 11.7",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-400-04",
+      "title": "Доказательства: как установить факты и выбрать стандарт",
+      "durationMinutes": 8,
+      "file": "04.md",
+      "sources": [
+        {
+          "act": "judicial",
+          "sections": "§§ 6.1–6.6",
+          "url": "https://forum.santamaria-rp.com/threads/judicial-code-%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8595/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§§ 1.4, 4.2–4.4, 4.9–4.11, 10.5",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-400-05",
+      "title": "Судебные ордера, неотложность и специальные гарантии",
+      "durationMinutes": 8,
+      "file": "05.md",
+      "sources": [
+        {
+          "act": "cpc",
+          "sections": "§§ 6.1–6.6, 8.5, 10.8",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        },
+        {
+          "act": "judicial",
+          "sections": "§§ 3.3, 4.1(c), 10.5, 11.1",
+          "url": "https://forum.santamaria-rp.com/threads/judicial-code-%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8595/"
+        },
+        {
+          "act": "immunity",
+          "sections": "специальный порядок и защищённые лица",
+          "url": "https://forum.santamaria-rp.com/threads/public-office-immunity-and-special-proceedings-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%B4%D0%BE%D0%BB%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D0%BD%D0%B5%D0%BF%D1%80%D0%B8%D0%BA%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D1%81%D0%BE%D0%B1%D0%BE%D0%BC-%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8%C2%BB.8598/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-400-06",
+      "title": "Судебное решение: квалификация, последствия и пересмотр",
+      "durationMinutes": 8,
+      "file": "06.md",
+      "sources": [
+        {
+          "act": "judicial",
+          "sections": "§§ 1.1, 8.3–8.5, 9.3–9.4, 11.1–11.6, 12.1–12.6, 13.1–13.5",
+          "url": "https://forum.santamaria-rp.com/threads/judicial-code-%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8595/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§§ 8.2, 10.6–10.7, 11.5–11.7",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        },
+        {
+          "act": "penal",
+          "sections": "§§ 1.7–1.10",
+          "url": "https://forum.santamaria-rp.com/threads/penal-code-%D0%A3%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8587/"
+        }
+      ]
+    }
+  ],
+  "sourceForum": "https://forum.santamaria-rp.com/forums/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE.69/"
+}

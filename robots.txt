@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://klissrrzxc.github.io/ajpa-academy/sitemap.xml

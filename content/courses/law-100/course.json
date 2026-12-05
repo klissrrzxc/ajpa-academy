@@ -1,0 +1,128 @@
+{
+  "id": "LAW-100",
+  "title": "Основы права и юстиции",
+  "description": "Научитесь оценивать игровые ситуации и выбирать законные механизмы их разрешения.",
+  "version": "0.2",
+  "reviewedAt": "2026-12-05",
+  "status": "draft",
+  "durationMinutes": 29,
+  "requiredForExam": false,
+  "modules": [
+    {
+      "id": "LAW-100-01",
+      "title": "Право и государство: кто за что отвечает",
+      "durationMinutes": 5,
+      "file": "01.md",
+      "sources": [
+        {
+          "act": "constitution",
+          "sections": "§§ 1.1–1.7, 2.3, 5–7",
+          "url": "https://forum.santamaria-rp.com/threads/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D1%8F-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8451/"
+        },
+        {
+          "act": "penal",
+          "sections": "§ 1.1",
+          "url": "https://forum.santamaria-rp.com/threads/penal-code-%D0%A3%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8587/"
+        },
+        {
+          "act": "judicial",
+          "sections": "§ 4.1",
+          "url": "https://forum.santamaria-rp.com/threads/judicial-code-%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8595/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-100-02",
+      "title": "Как определить правонарушение",
+      "durationMinutes": 6,
+      "file": "02.md",
+      "sources": [
+        {
+          "act": "penal",
+          "sections": "§§ 1.1–1.2, 4.9(a)",
+          "url": "https://forum.santamaria-rp.com/threads/penal-code-%D0%A3%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8587/"
+        },
+        {
+          "act": "aoc",
+          "sections": "§§ 1.2–1.6, 3.12(e)",
+          "url": "https://forum.santamaria-rp.com/threads/administrative-offenses-code-%D0%9A%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81-%D0%BE%D0%B1-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%D1%85.8589/"
+        },
+        {
+          "act": "civil",
+          "sections": "§§ 6.1, 6.3",
+          "url": "https://forum.santamaria-rp.com/threads/civil-code-%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8591/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-100-03",
+      "title": "Полномочия, основания и порядок действий",
+      "durationMinutes": 7,
+      "file": "03.md",
+      "sources": [
+        {
+          "act": "constitution",
+          "sections": "§§ 2.6–2.7",
+          "url": "https://forum.santamaria-rp.com/threads/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D1%8F-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8451/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§§ 1.4, 2.3–2.4, 3.4, 3.13, 8.1–8.5",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        },
+        {
+          "act": "penal",
+          "sections": "§ 1.9",
+          "url": "https://forum.santamaria-rp.com/threads/penal-code-%D0%A3%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8587/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-100-04",
+      "title": "Доказательства: как отделить факты от версий",
+      "durationMinutes": 6,
+      "file": "04.md",
+      "sources": [
+        {
+          "act": "constitution",
+          "sections": "§§ 2.9–2.11",
+          "url": "https://forum.santamaria-rp.com/threads/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D1%8F-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8451/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§§ 1.4(f), 4.2–4.4, 8.3",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-100-05",
+      "title": "Как выбрать механизм разрешения конфликта",
+      "durationMinutes": 5,
+      "file": "05.md",
+      "sources": [
+        {
+          "act": "judicial",
+          "sections": "§§ 4.1–4.2, часть IX",
+          "url": "https://forum.santamaria-rp.com/threads/judicial-code-%D0%A1%D1%83%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8595/"
+        },
+        {
+          "act": "justice",
+          "sections": "§§ 5.2–5.3",
+          "url": "https://forum.santamaria-rp.com/threads/justice-and-prosecution-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%AE%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B5-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81%C2%BB.8596/"
+        },
+        {
+          "act": "civil",
+          "sections": "§§ 6.1–6.3",
+          "url": "https://forum.santamaria-rp.com/threads/civil-code-%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8591/"
+        },
+        {
+          "act": "constitution",
+          "sections": "§§ 2.7–2.8",
+          "url": "https://forum.santamaria-rp.com/threads/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D1%8F-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8451/"
+        }
+      ]
+    }
+  ],
+  "sourceForum": "https://forum.santamaria-rp.com/forums/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE.69/"
+}

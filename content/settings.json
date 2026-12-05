@@ -1,0 +1,44 @@
+{
+  "forum": "https://forum.santamaria-rp.com/",
+  "legislation": "https://forum.santamaria-rp.com/forums/69/",
+  "applicationUrl": "",
+  "registryUrl": "",
+  "academyForumUrl": "",
+  "heroPhoto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lacityhall2.jpg/1280px-Lacityhall2.jpg",
+  "cityPhoto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lacityhall2.jpg/1280px-Lacityhall2.jpg",
+  "applicationEmbed": true,
+  "officialResources": [
+    {
+      "title": "Государственный реестр частных адвокатов",
+      "url": "https://forum.santamaria-rp.com/threads/8389/",
+      "description": "Учёт выданных адвокатских лицензий. Не реестр квалификаций AJPA."
+    },
+    {
+      "title": "Заявления на получение лицензии частного адвоката",
+      "url": "https://forum.santamaria-rp.com/threads/8388/",
+      "description": "Официальная процедура подачи заявления на лицензию."
+    },
+    {
+      "title": "Адвокатура",
+      "url": "https://forum.santamaria-rp.com/forums/72/",
+      "description": "Профильный раздел форума."
+    },
+    {
+      "title": "Прокуратура",
+      "url": "https://forum.santamaria-rp.com/forums/71/",
+      "description": "Профильный раздел форума."
+    },
+    {
+      "title": "Суд штата",
+      "url": "https://forum.santamaria-rp.com/forums/70/",
+      "description": "Профильный раздел форума."
+    },
+    {
+      "title": "Мэрия",
+      "url": "https://forum.santamaria-rp.com/forums/24/",
+      "description": "Правительственный раздел форума."
+    }
+  ],
+  "release": "1.0 RC1",
+  "siteUrl": ""
+}

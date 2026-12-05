@@ -1,0 +1,9 @@
+_site/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.docx
+*.xlsx
+*.zip
+*.gs

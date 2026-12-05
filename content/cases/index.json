@@ -1,0 +1,173 @@
+[
+  {
+    "id": "CASE-001",
+    "title": "Спорное задержание",
+    "level": "BASIC",
+    "topic": "Свобода и процессуальные сроки",
+    "duration": 5,
+    "courses": [
+      "LAW-100",
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-001.json"
+  },
+  {
+    "id": "CASE-002",
+    "title": "Оружие и бронежилет",
+    "level": "BASIC",
+    "topic": "Разграничение УК и КоАП",
+    "duration": 5,
+    "courses": [
+      "LAW-100",
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-002.json"
+  },
+  {
+    "id": "CASE-003",
+    "title": "Виновен, но права нарушены",
+    "level": "STANDARD",
+    "topic": "Допустимость и независимый источник",
+    "duration": 7,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-003.json"
+  },
+  {
+    "id": "CASE-004",
+    "title": "Сотрудник превысил полномочия?",
+    "level": "STANDARD",
+    "topic": "Должностная ответственность",
+    "duration": 7,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-004.json"
+  },
+  {
+    "id": "CASE-005",
+    "title": "Свидетель против видеозаписи",
+    "level": "STANDARD",
+    "topic": "Достоверность и стандарт доказанности",
+    "duration": 7,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-005.json"
+  },
+  {
+    "id": "CASE-006",
+    "title": "Несколько обвинений",
+    "level": "STANDARD",
+    "topic": "Квалификация и пределы наказания",
+    "duration": 7,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-006.json"
+  },
+  {
+    "id": "CASE-007",
+    "title": "Жалоба на государственное ведомство",
+    "level": "STANDARD",
+    "topic": "Выбор меры реагирования",
+    "duration": 7,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-007.json"
+  },
+  {
+    "id": "CASE-008",
+    "title": "Неприкосновенный гражданин",
+    "level": "ADVANCED",
+    "topic": "Особый порядок ответственности",
+    "duration": 9,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-008.json"
+  },
+  {
+    "id": "CASE-009",
+    "title": "Разрешение по рации",
+    "level": "ADVANCED",
+    "topic": "Неотложность и судебный контроль",
+    "duration": 9,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-009.json"
+  },
+  {
+    "id": "CASE-010",
+    "title": "Инструкция против закона",
+    "level": "ADVANCED",
+    "topic": "Иерархия норм и конституционный контроль",
+    "duration": 9,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-010.json"
+  },
+  {
+    "id": "CASE-011",
+    "title": "Бар без лицензии",
+    "level": "STANDARD",
+    "topic": "Государственный контроль и исправимое нарушение",
+    "duration": 7,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-011.json"
+  },
+  {
+    "id": "CASE-012",
+    "title": "Конфликт государственных органов",
+    "level": "ADVANCED",
+    "topic": "Компетенция и независимость суда",
+    "duration": 9,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-012.json"
+  },
+  {
+    "id": "CASE-013",
+    "title": "Апелляция на собственное решение",
+    "level": "ADVANCED",
+    "topic": "Независимый пересмотр",
+    "duration": 9,
+    "courses": [
+      "LAW-200",
+      "LAW-300",
+      "LAW-400"
+    ],
+    "path": "content/cases/CASE-013.json"
+  }
+]

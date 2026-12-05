@@ -1,0 +1,136 @@
+{
+  "id": "LAW-300",
+  "title": "Прокурорская деятельность",
+  "description": "Научитесь проверять законность, выбирать меры реагирования и обосновывать обвинение.",
+  "version": "0.1",
+  "reviewedAt": "2026-12-05",
+  "status": "draft",
+  "durationMinutes": 41,
+  "requiredForExam": false,
+  "modules": [
+    {
+      "id": "LAW-300-01",
+      "title": "Профессия прокурора: законность, а не количество наказаний",
+      "durationMinutes": 5,
+      "file": "01.md",
+      "sources": [
+        {
+          "act": "justice",
+          "sections": "§§ 1.1–1.4, 2.1–2.4, 3.2, 4.1–4.4",
+          "url": "https://forum.santamaria-rp.com/threads/justice-and-prosecution-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%AE%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B5-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81%C2%BB.8596/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-300-02",
+      "title": "Полномочия: надзор, процессуальные решения и руководство",
+      "durationMinutes": 7,
+      "file": "02.md",
+      "sources": [
+        {
+          "act": "justice",
+          "sections": "§§ 3.2–3.3, 4.2–4.5, 5.1–5.4, 6.1, 9.1–9.3",
+          "url": "https://forum.santamaria-rp.com/threads/justice-and-prosecution-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%AE%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B5-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81%C2%BB.8596/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§§ 6.1–6.6, 7.5",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-300-03",
+      "title": "Жалобы граждан и прокурорские проверки",
+      "durationMinutes": 7,
+      "file": "03.md",
+      "sources": [
+        {
+          "act": "justice",
+          "sections": "§§ 5.2–5.4, 7.1–7.4, 11.1–11.3",
+          "url": "https://forum.santamaria-rp.com/threads/justice-and-prosecution-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%AE%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B5-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81%C2%BB.8596/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§§ 2.7, 3.4, 7.9",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-300-04",
+      "title": "Установление нарушения: факты, состав, доказательства",
+      "durationMinutes": 7,
+      "file": "04.md",
+      "sources": [
+        {
+          "act": "penal",
+          "sections": "глава 1",
+          "url": "https://forum.santamaria-rp.com/threads/penal-code-%D0%A3%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8587/"
+        },
+        {
+          "act": "aoc",
+          "sections": "главы 1–2",
+          "url": "https://forum.santamaria-rp.com/threads/administrative-offenses-code-%D0%9A%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81-%D0%BE%D0%B1-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%D1%85.8589/"
+        },
+        {
+          "act": "cpc",
+          "sections": "§§ 4.2–4.4, 6.5–6.6, 7.4–7.7, 8.3",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        },
+        {
+          "act": "immunity",
+          "sections": "§§ 2.1, 3.1–3.2 и специальные процедуры",
+          "url": "https://forum.santamaria-rp.com/threads/public-office-immunity-and-special-proceedings-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%B4%D0%BE%D0%BB%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%BD%D0%BE%D0%B9-%D0%BD%D0%B5%D0%BF%D1%80%D0%B8%D0%BA%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%BE%D1%81%D0%BE%D0%B1%D0%BE%D0%BC-%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5-%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8%C2%BB.8598/"
+        },
+        {
+          "act": "justice",
+          "sections": "§§ 4.4, 7.4, 8.3",
+          "url": "https://forum.santamaria-rp.com/threads/justice-and-prosecution-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%AE%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B5-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81%C2%BB.8596/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-300-05",
+      "title": "Меры прокурорского реагирования: выбираем инструмент",
+      "durationMinutes": 8,
+      "file": "05.md",
+      "sources": [
+        {
+          "act": "justice",
+          "sections": "§§ 5.3, 6.1–6.8",
+          "url": "https://forum.santamaria-rp.com/threads/justice-and-prosecution-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%AE%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B5-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81%C2%BB.8596/"
+        },
+        {
+          "act": "aoc",
+          "sections": "§§ 9.1–9.4, 9.6–9.8",
+          "url": "https://forum.santamaria-rp.com/threads/administrative-offenses-code-%D0%9A%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81-%D0%BE%D0%B1-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%D1%85.8589/"
+        }
+      ]
+    },
+    {
+      "id": "LAW-300-06",
+      "title": "Уголовное преследование и государственное обвинение",
+      "durationMinutes": 7,
+      "file": "06.md",
+      "sources": [
+        {
+          "act": "cpc",
+          "sections": "§§ 3.4, 7.1–7.9, 8.1–8.5, 10.2–10.10",
+          "url": "https://forum.santamaria-rp.com/threads/criminal-procedure-code-%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8588/"
+        },
+        {
+          "act": "justice",
+          "sections": "§§ 8.1–8.3, 9.2–9.3",
+          "url": "https://forum.santamaria-rp.com/threads/justice-and-prosecution-act-%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%C2%AB%D0%9E-%D0%AE%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B5-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81%C2%BB.8596/"
+        },
+        {
+          "act": "penal",
+          "sections": "глава 1",
+          "url": "https://forum.santamaria-rp.com/threads/penal-code-%D0%A3%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81-%D1%88%D1%82%D0%B0%D1%82%D0%B0-%D0%A1%D0%B0%D0%BD-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81.8587/"
+        }
+      ]
+    }
+  ],
+  "sourceForum": "https://forum.santamaria-rp.com/forums/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE.69/"
+}
