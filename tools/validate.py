@@ -5,7 +5,7 @@ from urllib.parse import urlsplit, unquote
 from bs4 import BeautifulSoup
 from xml.etree import ElementTree as ET
 R=Path(__file__).resolve().parents[1]
-PAGES=['index.html','programs.html','law-100.html','law-200.html','law-300.html','law-400.html','cases.html','examination.html','reference.html','search.html','rp.html']
+PAGES=['index.html','programs.html','law-100.html','law-200.html','law-300.html','law-400.html','gov-100.html','cases.html','examination.html','reference.html','search.html','rp.html']
 assert set(p.name for p in R.glob('*.html'))==set(PAGES), 'Unexpected HTML files'
 parsed={p:BeautifulSoup((R/p).read_text(),'html.parser') for p in PAGES}
 for name,s in parsed.items():
@@ -22,20 +22,21 @@ for name,s in parsed.items():
    if u.fragment and path in parsed:assert parsed[path].find(id=unquote(u.fragment)),(name,n[attr])
  for im in s.select('img'):assert im.get('alt'),name
 mods=quizzes=0
-for name in PAGES[2:6]:
+for name in PAGES[2:7]:
  s=parsed[name]; mods+=len(s.select('.module')); quizzes+=len(s.select('fieldset[data-answer]'))
+ assert len(s.select('.module-rp'))==len(s.select('.module')),name
  for fs in s.select('fieldset[data-answer]'):
   assert fs.select_one('input[value="'+fs['data-answer']+'"]') and fs.select_one('.feedback')['data-explanation']
 assert len(parsed['rp.html'].select('.rp-question'))==8
-for name in PAGES[2:6]:
+for name in PAGES[2:7]:
  assert len(parsed[name].select('#rp-practice .rp-question'))==3,name
  assert parsed[name].select_one('a[href="rp.html"]'),name
 cases=parsed['cases.html'].select('article.case'); roles=sum(len(c.select('[data-role-panel]')) for c in cases)
-assert (mods,quizzes,len(cases),roles)==(23,58,13,39)
-svgs=list((R/'assets/diagrams').glob('*.svg'));assert len(svgs)==46
+assert (mods,quizzes,len(cases),roles)==(29,70,13,39)
+svgs=list((R/'assets/diagrams').glob('*.svg'));assert len(svgs)==50
 for p in svgs:ET.parse(p)
 for p in (R/'content').rglob('*.json'):json.loads(p.read_text())
-idx=(R/'assets/search-index.js').read_text();index=json.loads(idx.removeprefix('window.AJPA_INDEX=').removesuffix(';'));assert len(index)==56
+idx=(R/'assets/search-index.js').read_text();index=json.loads(idx.removeprefix('window.AJPA_INDEX=').removesuffix(';'));assert len(index)==66
 for i in index:
  u=urlsplit(i['url'])
  if not u.scheme:assert u.path in parsed and (not u.fragment or parsed[u.path].find(id=u.fragment)),i['url']

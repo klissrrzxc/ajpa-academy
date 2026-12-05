@@ -10,3 +10,5 @@
 
 /* RP Skills */
 .rp-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:18px 0}.rp-toc a,.rp-question{border:1px solid #000;padding:12px 14px;overflow-wrap:anywhere}.rp-question{margin:12px 0}.rp-question summary{cursor:pointer;font-weight:600}.rp-question p{margin-bottom:0}.rp-steps li{padding:7px 0}.rp-sources,.rp-crosslink{font-size:.9rem;overflow-wrap:anywhere}.table-scroll{overflow-x:auto;max-width:100%}.table-scroll table{border-collapse:collapse;width:100%}.table-scroll td,.table-scroll th{padding:9px;border:1px solid #aaa;text-align:left}.rp-practice{scroll-margin-top:24px}@media(max-width:700px){.rp-toc{grid-template-columns:1fr}}
+
+.module-rp{border:1px solid #000;border-left:4px solid #000;padding:16px 18px;margin:26px 0;min-width:0}.module-rp h3{margin:8px 0 12px}.module-rp-answer p{padding:0 12px 12px}.module-rp p{overflow-wrap:anywhere}
